@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+*.bin
+
+env.yaml
+
+# Game files
+*.exe
+*.utoc
+*.ucas
+*.pak
+*.sig
